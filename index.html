@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AADAI Fashion Store</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="bg-[#060816] text-white overflow-x-hidden">
+
+    <div id="loader">
+
+        <div class="spinner"></div>
+
+    </div>
+
+    <header
+        class="fixed top-0 left-0 w-full bg-[#060816]/95 backdrop-blur-md z-50">
+
+        <div
+            class="max-w-7xl mx-auto px-6 lg:px-16 py-5 flex justify-between items-center">
+
+            <h1
+                class="text-cyan-400 text-3xl font-bold">
+
+                AADAI
+
+            </h1>
+
+            <button
+                id="menuBtn"
+                class="lg:hidden text-3xl">
+
+                ☰
+
+            </button>
+
+            <ul
+                id="navMenu"
+                class="hidden lg:flex gap-8 font-medium">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#products">Products</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#reviews">Reviews</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <button
+                class="hidden lg:block bg-cyan-400 text-black px-6 py-3 rounded-full font-bold">
+
+                Shop Now
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <section
+        id="home"
+        class="min-h-screen flex items-center pt-40 px-6 lg:px-16">
+
+        <div
+            class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+
+            <div>
+
+                <h1
+                    class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
+
+                    Next Level
+
+                    <span class="text-cyan-400">
+
+                        Fashion Store
+
+                    </span>
+
+                </h1>
+
+                <p
+                    class="text-gray-300 mt-6 text-lg leading-8">
+
+                    Discover premium collections
+                    with modern style and futuristic
+                    shopping experience.
+
+                </p>
+
+                <div
+                    class="flex gap-4 mt-8">
+
+                    <button
+                        class="bg-cyan-400 text-black px-8 py-4 rounded-full font-bold">
+
+                        Explore
+
+                    </button>
+
+                    <button
+                        class="border border-cyan-400 px-8 py-4 rounded-full">
+
+                        Collection
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div
+                class="flex justify-center">
+
+                <img
+                    src="image/photo-1521572267360-ee0c2909d518.jfif"
+                    class="hero-image rounded-3xl w-[430px] max-w-full">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section
+        class="py-24 px-6 lg:px-16">
+
+        <h2
+            class="text-center text-cyan-400 text-5xl font-bold mb-20">
+
+            Top Categories
+
+        </h2>
+
+        <div
+            class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <div class="card">
+                <img src="image/892458.png">
+                <h3>Fashion</h3>
+                <p>Premium modern fashion collections.</p>
+            </div>
+
+            <div class="card">
+                <img src="image/1041916.png">
+                <h3>Shoes</h3>
+                <p>Comfortable and stylish footwear.</p>
+            </div>
+
+            <div class="card">
+                <img src="image/3081559.png">
+                <h3>Accessories</h3>
+                <p>Trending accessories.</p>
+            </div>
+
+            <div class="card">
+                <img src="image/2331970.png">
+                <h3>Watches</h3>
+                <p>Luxury smart watches.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section
+        id="products"
+        class="py-24 px-6 lg:px-16">
+
+        <h2
+            class="text-center text-cyan-400 text-5xl font-bold mb-20">
+
+            Featured Products
+
+        </h2>
+
+        <div
+            class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="product-card">
+
+                <img
+                    src="image/photo-1523398002811-999ca8dec234.jfif">
+
+                <div class="product-content">
+
+                    <h3>Premium Hoodie</h3>
+
+                    <p>
+                        Comfortable premium hoodie.
+                    </p>
+
+                    <button
+                        class="buy-btn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000">
+
+                <div class="product-content">
+
+                    <h3>Sport Shoes</h3>
+
+                    <p>
+                        Stylish sports shoes.
+                    </p>
+
+                    <button
+                        class="buy-btn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-card">
+
+                <img
+                    src="image/photo-1523170335258-f5ed11844a49.jfif">
+
+                <div class="product-content">
+
+                    <h3>Luxury Watch</h3>
+
+                    <p>
+                        Premium watch design.
+                    </p>
+
+                    <button
+                        class="buy-btn">
+
+                        Buy Now
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section
+        id="about"
+        class="py-24 px-6 lg:px-16">
+
+        <div
+            class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+
+            <img
+                src="image/photo-1529139574466-a303027c1d8b.jfif"
+                class="rounded-3xl">
+
+            <div>
+
+                <h2
+                    class="text-5xl font-bold mb-6">
+
+                    Why Choose AADAI?
+
+                </h2>
+
+                <p
+                    class="text-gray-300 leading-8">
+
+                    Premium quality products,
+                    modern design and responsive
+                    shopping experience.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section
+        id="reviews"
+        class="py-24 px-6 lg:px-16">
+
+        <h2
+            class="text-center text-cyan-400 text-5xl font-bold mb-20">
+
+            Customer Reviews
+
+        </h2>
+
+        <div
+            class="max-w-7xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="review-card">
+
+                <h3>Sarah</h3>
+
+                <p>
+                    Amazing quality and modern UI.
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <h3>David</h3>
+
+                <p>
+                    Responsive and futuristic.
+                </p>
+
+            </div>
+
+            <div class="review-card">
+
+                <h3>Emily</h3>
+
+                <p>
+                    One of the best layouts.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section
+        id="contact"
+        class="py-24 px-6 lg:px-16">
+
+        <h2
+            class="text-center text-cyan-400 text-5xl font-bold mb-20">
+
+            Contact Us
+
+        </h2>
+
+        <form
+            id="contactForm"
+            class="max-w-3xl mx-auto flex flex-col gap-6">
+
+            <input
+                type="text"
+                placeholder="Name"
+                class="input-box">
+
+            <input
+                type="email"
+                placeholder="Email"
+                class="input-box">
+
+            <textarea
+                rows="6"
+                placeholder="Message"
+                class="input-box"></textarea>
+
+            <button
+                class="bg-cyan-400 text-black p-4 rounded-xl font-bold">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <button
+        id="topBtn">
+
+        ↑
+
+    </button>
+
+    <footer>
+
+        © 2026 AADAI STUDIO
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
